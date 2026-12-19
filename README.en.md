@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://goofa.xyz/"><strong>Goofa · Pocket Universe ↗ goofa.xyz</strong></a><br>
+  <a href="https://goofa.xyz/#pocket-universe"><strong>Goofa · Pocket Universe ↗ goofa.xyz</strong></a><br>
   <a href="https://goofa.xyz/flash?work=everest&amp;board=hifi">Web flasher</a> · <a href="#controls">Controls</a> · <a href="https://goofa.xyz/blog/everest-gyro">Design notes (Chinese)</a> · <a href="#build">Build</a>
 </p>
 

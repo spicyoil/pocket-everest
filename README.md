@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://goofa.xyz/"><strong>搞点好玩的 · 口袋宇宙系列 ↗ goofa.xyz</strong></a><br>
+  <a href="https://goofa.xyz/#pocket-universe"><strong>搞点好玩的 · 口袋宇宙系列 ↗ goofa.xyz</strong></a><br>
   <a href="https://goofa.xyz/flash?work=everest&amp;board=hifi">网页烧录</a> · <a href="#操作指南">操作指南</a> · <a href="https://goofa.xyz/blog/everest-gyro">视角设计手记</a> · <a href="#从源码构建">从源码构建</a>
 </p>
 
@@ -39,7 +39,7 @@
 | 正对自己，短按屏幕下方实体键 | 把当前握姿设为正面 |
 | 长按实体键约 1 秒再松开 | 进入视角设置，按提示记录个人视角或常用支架 |
 
-还没有设备？在 [goofa.xyz](https://goofa.xyz/) 的「口袋宇宙」里选择「珠穆朗玛峰」即可试玩。上表对应实机 V18.2。
+还没有设备？在 goofa.xyz 的[「口袋宇宙」](https://goofa.xyz/#pocket-universe)里选择「珠穆朗玛峰」即可试玩。上表对应实机 V18.2。
 
 ## 山为什么看起来在玻璃后面
 
