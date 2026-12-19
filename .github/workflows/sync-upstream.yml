@@ -1,0 +1,22 @@
+# 每天把原作者 fusss9/pocket-everest 的 main 合并进本 fork。
+# 有冲突时任务失败，需在本地手动合并。
+name: Sync upstream
+on:
+  schedule:
+    - cron: "0 1 * * *"   # 每天 UTC 1:00（北京时间 9:00）
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Merge upstream main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --no-rebase --no-edit https://github.com/fusss9/pocket-everest.git main
+          git push origin HEAD:main
